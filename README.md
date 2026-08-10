@@ -106,7 +106,7 @@ docker compose up --build
 
 **Grafana dashboard visualizing request count:**
 
-![Grafana Dashboard_1](screenshots/grafana-dashboard_1.jpg)
+![Grafana Dashboard_1](screenshots/Grafana_dashboard_1.jpg)
 
 ![Grafana Dashboard_2](screenshots/grafana-dashboard_2.jpg)
 
