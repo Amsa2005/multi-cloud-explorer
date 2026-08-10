@@ -87,11 +87,21 @@ docker compose up --build
 
 ## Sample Output
 
-Prometheus `/metrics` endpoint:
+**Flask app running on `localhost:5000`:**
 
-```
-request_count_total 3.0
-```
+![Flask App](screenshots/flask-app.jpg)
+
+**Docker Desktop — all containers running:**
+
+![Docker Desktop Containers](screenshots/docker-desktop-containers.jpg)
+
+**Prometheus tracking `request_count_total`:**
+
+![Prometheus Metrics](screenshots/prometheus-metrics.jpg)
+
+**Grafana dashboard visualizing request count:**
+
+![Grafana Dashboard](screenshots/grafana-dashboard.jpg)
 
 Grafana dashboards display real-time graphs for:
 - Request count growth
