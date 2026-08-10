@@ -88,6 +88,10 @@ docker compose up --build
 
 ## Sample Output
 
+**Database:**
+
+![Database](screenshots/database.jpg)
+
 **Flask app running on `localhost:5000`:**
 
 ![Flask App](screenshots/flask-app.jpg)
@@ -102,7 +106,9 @@ docker compose up --build
 
 **Grafana dashboard visualizing request count:**
 
-![Grafana Dashboard](screenshots/grafana-dashboard.jpg)
+![Grafana Dashboard_1](screenshots/grafana-dashboard_1.jpg)
+
+![Grafana Dashboard_2](screenshots/grafana-dashboard_2.jpg)
 
 Grafana dashboards display real-time graphs for:
 - Request count growth
